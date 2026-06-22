@@ -1,0 +1,6 @@
+# ninja log v6
+18	671	8038563348218315	CMakeFiles/bank_system.dir/User.cpp.obj	6eae4b95ce2f3fcf
+12	677	8038563348158256	CMakeFiles/bank_system.dir/main.cpp.obj	fe21b7d611fe28f5
+20	682	8038563348248342	CMakeFiles/bank_system.dir/BankAccount.cpp.obj	24aeae122f9d0af6
+15	687	8038563348198291	CMakeFiles/bank_system.dir/Transaction.cpp.obj	a0e22680737d3d7
+687	957	8038563354914418	bank_system.exe	b128df58b0eaf49b

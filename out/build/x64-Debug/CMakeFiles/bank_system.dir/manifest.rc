@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Projects/Task4_BankSystem/out/build/x64-Debug/CMakeFiles/bank_system.dir/embed.manifest"
